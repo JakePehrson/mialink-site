@@ -1,4 +1,5 @@
 .freebuff/
+.secrets/
 allowed-origins.txt
 contact-token.txt
 dist/
